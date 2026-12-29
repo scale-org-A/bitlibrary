@@ -1,0 +1,35 @@
+<!-- sideClass.html -->
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <div class="swiper-container" th:fragment="slideClass">
+    <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <a href="#"><img src="/images/scheduling/Rlanguage-1.jpg"></a>
+        </div>
+        <div class="swiper-slide">
+          <a href="#"><img src="/images/scheduling/increase-2.jpg"></a>
+        </div>
+        <div class="swiper-slide">
+          <a href="#"><img src="/images/scheduling/Gephi-3.jpg"></a>
+        </div>
+        <div class="swiper-slide">
+          <a href="#"><img src="/images/scheduling/text-4.jpg"></a>
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="/js/scheduling/slideClass.js"></script>
+  </div>
+  <!-- Swiper JS -->
+</body>
+</html>
